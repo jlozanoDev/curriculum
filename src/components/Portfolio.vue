@@ -27,6 +27,7 @@ const techColors = {
   jquery: '#0769ad',
   bootstrap: '#7952b3',
   docker: '#2496ed',
+  wordpress: '#21759b',
 };
 
 const codeSnippet = `$portfolio = [

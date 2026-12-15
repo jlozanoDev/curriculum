@@ -90,6 +90,7 @@ export const profileData = {
     { name: "regresoAlFuturo", description: "Landing page temática sobre Regreso al Futuro", language: "HTML", techs: [{ name: "HTML5", icon: "html5" }, { name: "CSS3", icon: "css3" }] },
     { name: "ui-ux-Tienda-online", description: "Boceto de tienda online", language: "HTML", techs: [{ name: "HTML5", icon: "html5" }, { name: "CSS3", icon: "css3" }] },
     { name: "agents", description: "Proyecto ejemplo de agents.md", language: "Markdown", techs: [] },
+    { name: "ritmo360.es", description: "Plataforma web desarrollada con WordPress", language: "WordPress", url: "https://ritmo360.es", techs: [{ name: "WordPress", icon: "wordpress" }, { name: "PHP", icon: "php" }, { name: "CSS3", icon: "css3" }] },
     { name: "curriculum", description: "Curriculum vitae interactivo", language: "Vue", url: "https://jlozanodev.vercel.app", techs: [{ name: "Vue", icon: "vue" }, { name: "Vite", icon: "vite" }, { name: "Tailwind", icon: "tailwind" }] }
   ],
   contact: {
